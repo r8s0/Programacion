@@ -16,7 +16,7 @@ public class E7_array15elementos_V3 {
         
         int valorMaximo = t[0];
         int valorMinimo = t[0];
-        int[] u = new int [2];
+        int[] valores = new int [2];
         
         for(int i = 1; i < t.length; i++){
          
@@ -28,9 +28,9 @@ public class E7_array15elementos_V3 {
             }
             
         }
-        u[0] = valorMaximo;
-        u[1] = valorMinimo;
-        return u;
+        valores[0] = valorMaximo;
+        valores[1] = valorMinimo;
+        return valores;
         
     }
         

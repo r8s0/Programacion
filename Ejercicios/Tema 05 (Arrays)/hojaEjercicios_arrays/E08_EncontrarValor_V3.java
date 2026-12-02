@@ -45,22 +45,25 @@ public class E08_EncontrarValor_V3 {
         
         for(i = 0; i < t.length; i++){
             
-            if (t[i] == clave && !primeraOcurrencia){
-                primeraPosicion = i;
-                primeraOcurrencia = true;
-            }
-        
-            if (t[i] == clave){
-                ultimaPosicion = i;
+            if (t[i] == clave) {
+                
+                if (!primeraOcurrencia){
+                    primeraPosicion = i;
+                    ultimaPosicion = i;
+                    primeraOcurrencia = true;
+                }
+                else {
+                    ultimaPosicion = i;
+                }
+                
             }
                 
         }
         posiciones[0] = primeraPosicion;
         posiciones[1] = ultimaPosicion;
-        return posiciones;
-        
+        return posiciones;        
     }
-    
+        
     /**
      * Funcion main
      * Declara la tabla "t" y la tabla "claves", y llama a las funciones necesarias para imprimir los resultados.

@@ -8,6 +8,10 @@ public class E12_apuestas_V1 {
     con los 6 números de una apuesta de la primitiva, y la segunda (ordenada) 
     con los 6 núrneros de la combina ción ganadora. La función devolverá el 
     número de aciertos. 
+    -- La Lotería Primitiva es un juego de azar que consiste en elegir 6 números diferentes entre 1 y 49,
+    con el objetivo de acertar la combinación ganadora en el sorteo correspondiente. Notas:
+        ·Puedes utilizar los métodos que necesites de la clase Arrays, excepto los que realizan copia
+    de arrays
     -- V1: los valores de la apuesta y de la combinación 
     ganadora se escriben en el programa en orden ascendente. Usa el método de 
     búsqueda binaria de la clase Arrays.

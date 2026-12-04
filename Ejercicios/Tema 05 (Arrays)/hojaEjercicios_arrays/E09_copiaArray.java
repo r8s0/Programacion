@@ -11,15 +11,27 @@ public class E09_copiaArray {
     clase Arrays.
     */
     
+    /**
+     * Función copiaArray
+     * Copia el arrayOrigen en otra tabla llamada "copia"
+     * @param arrayOrigen - Es la tabla donde se almacena el array principal.
+     * @param numElemArray - Es un número entero mayor que cero que almacena cuantos elementos se desean copiar.
+     * @return - Devuelve la tabla principal copiada en la tabla "copia"
+     */
     static int[] copiaArray (int[] arrayOrigen, int numElemArray){
         int[] copia = new int [numElemArray];
-        
-        for(int i = 0; i < arrayOrigen.length; i++){
+
+        for(int i = 0; i < arrayOrigen.length && i < numElemArray; i++){
             copia[i] = arrayOrigen[i];
         }
         return copia;
     }
     
+    /**
+     * Función main
+     * Declara la tabla "arrayOrigen" y la tabla "copia", además de llamar a las funciones necesarias.
+     * @param args 
+     */
     public static void main(String[] args) {
         
         Scanner sc = new Scanner(System.in);
@@ -30,7 +42,7 @@ public class E09_copiaArray {
             while(!valido){
                 
                 try{
-                    System.out.print("Introduce cuantos elementos deseas que tenga el array: ");
+                    System.out.print("Introduce cuantos elementos deseas copiar: ");
                     numElemArray = sc.nextInt();
                     if(numElemArray > 0){
                         valido = true;
@@ -47,35 +59,9 @@ public class E09_copiaArray {
             
         }while(numElemArray <= 0);
         
-        int[] arrayOrigen = new int [numElemArray];
-        
-        valido = false; // Restablezco la variable valido a false porque la voy a volver a usar en este for.
-        
-        for(int i = 0; i < arrayOrigen.length; i++){
-            
-            do{
-            
-                while(!valido){
-                
-                    try{
-                        System.out.println("Introduce el numero " + (i + 1) + " del array:");
-                        arrayOrigen[i] = sc.nextInt();
-                        if(arrayOrigen[i] > 0){
-                            valido = true;
-                        }
-                        else{
-                            System.out.println("Error: introduce un numero mayor que cero.");
-                        }
-                    } catch(InputMismatchException e){
-                        System.out.println("Error: introduce un numero positivo mayor que cero. ");
-                        sc.nextLine();
-                    }
-                
-                }
-                
-            }while(numElemArray <= 0);
-                     
-        }
+        System.out.println("");
+
+        int[] arrayOrigen = {10, 15, 20, 25, -4, -8};
         
         System.out.println("El array original es: " + Arrays.toString(arrayOrigen));
         

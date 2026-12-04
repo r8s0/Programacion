@@ -43,7 +43,7 @@ public class E12_apuestas_V2 {
     
     /**
      * Funcion main
-     * Declara la tabla "apuesta" y la tabla "combGanadora", además de llamar a las funciones necesarias.
+     * Declara la tabla "apuesta" y la tabla "combGanadora", además de llamar a las funciones necesarias para leer las tablas e imprimir el número de aciertos.
      * @param args 
      */
     public static void main(String[] args) {

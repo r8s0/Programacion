@@ -3,6 +3,19 @@ import java.util.Arrays;
 
 public class E14_sinRepetidos_V2 {
     
+    /* ENUNCIADO:
+    Implementar la función: int[l sinRepetidos t ) , que construye y devuelve una
+    tabla de la longitud apropiada, con los elementos de t, donde se han eliminado los da-
+    tos repetidos.
+    Nota: Para solucionar este ejercicio debes implementar la siguiente función:
+    static int[] sinRepetidos(int[] t) y utilizar el método copyOf para ir construyendo 
+    el array sin los elementos repetidos.
+    Ejemplo de ejecución::
+    tabla inicial: [1, 7, 2, 3, 2, 7, 0, 7, 1, 3, 4, 2, 3, 5]
+    tabla sin repetidos: [0, 1, 2, 3, 4, 5, 7]
+    V2: en lugar de usar la función buscar utilizar Arrays.binarySearch.
+    */
+    
     /**
      * Función sinRepetidos
      * Copia los valores de la tabla principal una sola vez sin duplicados en la tabla "sinCopias".
